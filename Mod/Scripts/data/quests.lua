@@ -26,6 +26,9 @@ return {
     },
     goalQuestId = "Main_RayneSyndicate",
     goalBossRowNames = {
+        -- boss 1
         ["BOSS_BATTLE_NAME_GrassBoss"] = true,
+        -- boss 2
+        
     },
 }

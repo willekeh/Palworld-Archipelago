@@ -17,7 +17,7 @@ RegisterHook("/Script/Pal.PalBossTower:WriteBossDefeatRecord_ServerInternal",
             return bossTower:GetBossBattleRowName():ToString()
         end)
         -- Dev check: shows the internal name of every boss defeat
-        -- logger.write("boss defeated: " .. tostring(rowName))
+        logger.write("boss defeated: " .. tostring(rowName))
         if not lookupSucceeded then
             logger.writeToFile("boss defeated, could not read the row name: " .. tostring(rowName))
             return
